@@ -1,0 +1,23 @@
+# Local config & server files
+config.php
+.htaccess
+.user.ini
+php.ini
+.env
+.env.*
+!.env.example
+install.php.done-*
+
+# Runtime storage, uploads, downloads, logs, backups
+storage/
+downloads/
+uploads/
+tmp/
+cgi-bin/
+.well-known/
+*.log
+stderr.log
+*.zip
+*.tar.gz
+*.bak
+.DS_Store
